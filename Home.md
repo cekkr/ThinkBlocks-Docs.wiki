@@ -7,6 +7,6 @@ Front end (app)
 - Native Swift app for iOS
 - HTML/JS/CSS UI through web view
 
-Back end:
+Back end (using NodeJS):
 - AI APIs server and accounts manager
 - Repositories
