@@ -10,3 +10,6 @@ Front end (app)
 Back end (using NodeJS):
 - AI APIs server and accounts manager
 - Repositories
+
+# HTML UI
+Is used mainly for the management of the Google Blockly algorithm editor. I would share initially this web page outside the app to experiment the algorithms construction.
